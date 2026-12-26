@@ -2921,6 +2921,37 @@ namespace ScreenAssistant
             Grid.SetColumn(btnExitApp, 0);
             footer.Children.Add(btnExitApp);
 
+            var creatorMark = new StackPanel
+            {
+                Orientation = Orientation.Horizontal,
+                HorizontalAlignment = HorizontalAlignment.Center,
+                VerticalAlignment = VerticalAlignment.Center,
+                Opacity = 0.78,
+                ToolTip = "by ZEL"
+            };
+            creatorMark.Children.Add(new TextBlock
+            {
+                Text = "by",
+                FontFamily = UiFont,
+                FontSize = 10.5,
+                FontWeight = FontWeights.Medium,
+                Foreground = InkMuted,
+                VerticalAlignment = VerticalAlignment.Center,
+                Margin = new Thickness(0, 1, 5, 0)
+            });
+            UIElement zelLogo = LoadWordmarkImage("creator-zel.png", 13.5);
+            creatorMark.Children.Add(zelLogo);
+            creatorMark.MouseEnter += delegate
+            {
+                AnimateOpacity(creatorMark, 1.0, 140, CubicOut(), null);
+            };
+            creatorMark.MouseLeave += delegate
+            {
+                AnimateOpacity(creatorMark, 0.78, 180, CubicOut(), null);
+            };
+            Grid.SetColumn(creatorMark, 1);
+            footer.Children.Add(creatorMark);
+
             var rightBtns = new StackPanel { Orientation = Orientation.Horizontal };
             btnSaveSettings = MakeGlassButton(BrushOf(17, 24, 39, 232), Brushes.White, true);
             btnSaveSettings.Height = 32;

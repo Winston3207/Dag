@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Winston3207/Dag/releases/latest"><img src="https://img.shields.io/badge/⬇_Download_Dag_v0.6_(.exe)-10B981?style=for-the-badge" alt="Download Dag v0.6"></a>
   <a href="https://github.com/Winston3207/Dag/issues/new?template=feature_request.yml"><img src="https://img.shields.io/badge/💡_Suggest_a_Feature-7C3AED?style=for-the-badge" alt="Suggest a Feature"></a>
   <a href="https://github.com/Winston3207/Dag/issues/new?template=bug_report.yml"><img src="https://img.shields.io/badge/🐛_Report_a_Bug-DC2626?style=for-the-badge" alt="Report a Bug"></a>
 </p>
@@ -56,12 +57,16 @@ A fast, lightweight, open-source Windows AI screen co-pilot built as a single ze
 
 ## Quick Start
 
-### Requirements
+### Option 1: Download Ready-to-Run `Dag.exe` (Recommended — No Coding Required)
+1. Go to [**Releases → Latest**](https://github.com/Winston3207/Dag/releases/latest) and download **`Dag-v0.6-win-x64.zip`**.
+2. Extract the ZIP archive into any folder (keep `Dag.exe` and the `ui_assets` folder together).
+3. Double-click **`Dag.exe`** *(if Windows SmartScreen shows a warning because the `.exe` is unsigned, click **More info → Run anyway** — or build it yourself from source below)*.
+4. Click the gear icon (`⚙`) on the floating pill, choose a preset (`OpenAI`, `OpenRouter`, `Gemini`, `Groq`, or `Local`), paste your API key, click **Fetch** to pick a vision model, and click **Save**.
+
+### Option 2: Build from Source
 - Windows 10 / 11 (x64)
 - Built-in .NET Framework 4.8 C# compiler (`csc.exe`, pre-installed on Windows — no Visual Studio or NuGet required)
-- An API key for any OpenAI-compatible vision provider (or a local Ollama vision model like `qwen2.5vl`)
 
-### Build & Run
 ```powershell
 git clone https://github.com/Winston3207/Dag.git
 cd Dag
@@ -69,8 +74,6 @@ cd Dag
 .\Dag.exe --test
 .\Dag.exe
 ```
-
-Open the gear icon (`⚙`) on the floating pill, choose a preset (`OpenAI`, `OpenRouter`, `Gemini`, `Groq`, or `Local`), paste your API key, click **Fetch** to pick a vision model, and click **Save**.
 
 ### Optional: Local Whisper STT
 Text input and cloud STT work out of the box. For fast offline speech recognition on your own hardware:

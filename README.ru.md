@@ -16,6 +16,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Winston3207/Dag/releases/latest"><img src="https://img.shields.io/badge/⬇_Скачать_Dag_v0.6_(.exe)-10B981?style=for-the-badge" alt="Скачать Dag v0.6"></a>
   <a href="https://github.com/Winston3207/Dag/issues/new?template=feature_request.yml"><img src="https://img.shields.io/badge/💡_Предложить_идею-7C3AED?style=for-the-badge" alt="Предложить идею"></a>
   <a href="https://github.com/Winston3207/Dag/issues/new?template=bug_report.yml"><img src="https://img.shields.io/badge/🐛_Сообщить_о_баге-DC2626?style=for-the-badge" alt="Сообщить о баге"></a>
 </p>
@@ -56,12 +57,16 @@
 
 ## Быстрый старт
 
-### Требования
+### Вариант 1: Скачать готовый `Dag.exe` (без кода и компиляции)
+1. Перейдите в раздел [**Releases → Latest**](https://github.com/Winston3207/Dag/releases/latest) и скачайте архив **`Dag-v0.6-win-x64.zip`**.
+2. Распакуйте архив в любую папку (важно, чтобы `Dag.exe` и папка `ui_assets` лежали рядом).
+3. Запустите **`Dag.exe`** двойным кликом *(если Windows SmartScreen покажет предупреждение из-за отсутствия платной цифровой подписи — нажмите **Подробнее → Выполнить в любом случае**, либо соберите `.exe` сами из исходников ниже)*.
+4. Нажмите на шестерёнку (`⚙`), выберите пресет (`OpenAI`, `OpenRouter`, `Gemini`, `Groq` или `Local`), вставьте API-ключ, нажмите **Список** для выбора vision-модели и **Сохранить**.
+
+### Вариант 2: Собрать из исходного кода
 - Windows 10 / 11 (x64)
 - Встроенный компилятор .NET Framework 4.8 (`csc.exe`, уже есть в Windows — Visual Studio и NuGet не нужны)
-- API-ключ любого OpenAI-совместимого vision-провайдера (или локальная vision-модель в Ollama, например `qwen2.5vl`)
 
-### Сборка и запуск
 ```powershell
 git clone https://github.com/Winston3207/Dag.git
 cd Dag
@@ -69,8 +74,6 @@ cd Dag
 .\Dag.exe --test
 .\Dag.exe
 ```
-
-Нажмите на шестерёнку (`⚙`), выберите пресет (`OpenAI`, `OpenRouter`, `Gemini`, `Groq` или `Local`), вставьте API-ключ, нажмите **Список** для выбора vision-модели и **Сохранить**.
 
 ### Опционально: локальный Whisper STT
 Текстовый ввод и облачный STT работают сразу. Для быстрого офлайн-распознавания речи:
