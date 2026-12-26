@@ -1,0 +1,52 @@
+name: "💡 Feature Idea / Предложить идею"
+description: "Suggest what Dag should learn or support next / Предложить новую фичу или улучшение"
+title: "[Idea]: "
+labels: ["enhancement", "idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dag is in active early development (v0.6 alpha)** and your ideas directly shape v0.7 and v1.0!
+        *Вы можете описывать идеи на английском или русском языке.*
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should Dag be able to do? / Что добавить в Dag?
+      description: Describe the feature, workflow, or integration you want to see.
+      placeholder: "Example: Add support for controlling Spotify playback with 0 ms voice reflexes, or a custom hotkey macro recorder..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Real-world use case / Как вы будете этим пользоваться?
+      description: Give 1-2 concrete examples of commands you would say or type.
+      placeholder: "Example: While coding or gaming, I say 'Dag, ...' and it automatically..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / Категория
+      options:
+        - "Autonomous Agent & Work Mode"
+        - "0 ms Local Reflexes & Flash Mode"
+        - "Games & Pro Apps Control"
+        - "Voice / Whisper STT"
+        - "Liquid Glass UI & Animations"
+        - "Local Tools & Integrations"
+        - "Safety & Privacy"
+        - "Other"
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Extra context or references (optional) / Дополнительно
+      description: Links, mockups, or inspiration from other tools.
+    validations:
+      required: false

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🗺️ Roadmap & Early Alpha Info"
+    url: "https://github.com/Winston3207/Dag#roadmap--early-alpha-status"
+    about: "Check what is already planned for v0.7 and v1.0 before opening a duplicate request."

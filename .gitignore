@@ -1,0 +1,41 @@
+# Compiled binaries & build outputs
+Dag.exe
+Assistant.exe
+*.exe
+*.dll
+*.pdb
+*.obj
+bin/
+obj/
+.vs/
+
+# Runtime copied UI assets (source PNGs live in src/ui_assets/)
+/ui_assets/
+!src/ui_assets/
+!src/ui_assets/*.png
+
+# Local Whisper binaries & large GGML models
+whisper/
+whisper-vulkan/
+*.bin
+*.gguf
+
+# User secrets, configs, memory, skills & telemetry
+config.json
+dag_skills.json
+perf.jsonl
+memory/
+jit/
+*.key
+*.pem
+*.pfx
+*.p12
+.env
+.env.*
+
+# OS / Editor clutter
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+*.tmp

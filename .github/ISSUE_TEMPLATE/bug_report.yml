@@ -1,0 +1,80 @@
+name: "🐛 Bug Report / Сообщить о баге"
+description: "Report a crash, wrong click, voice issue, or unexpected behavior in Dag / Сообщить об ошибке или баге"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing **Dag (Early Alpha)**! Every bug report directly helps make the next release faster and smarter.
+        *Спасибо за тест ранней версии **Dag**! Вы можете писать на английском или русском языке.*
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Что произошло?
+      description: Briefly describe the bug and what you expected Dag to do.
+      placeholder: "Example: Asked Dag to walk forward in Minecraft, but the camera spun too far..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Как воспроизвести
+      description: Exact command (voice or text), active app/game, and mode (Flash or Work).
+      placeholder: |
+        1. Switch Dag to Work mode
+        2. Open Paint / Minecraft / Browser
+        3. Say or type "..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode & Area / Режим и область
+      options:
+        - "Flash Mode (fast reflexes / single step)"
+        - "Work Mode (multi-step autonomous)"
+        - "Voice / Whisper STT"
+        - "Mouse / Keyboard / Games"
+        - "Liquid Glass UI / Settings"
+        - "Local Tools (files / web search)"
+        - "Build / Startup"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Dag Version / Версия Dag
+      placeholder: "v0.6"
+      value: "v0.6"
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Model & Provider / Модель и провайдер
+      placeholder: "e.g. OpenRouter (google/gemini-2.5-flash), OpenAI (gpt-4.1-mini), Local Ollama"
+    validations:
+      required: false
+
+  - type: input
+    id: os
+    attributes:
+      label: Windows Version & Display / Windows и монитор
+      placeholder: "e.g. Windows 11 24H2, 2560x1440 @ 100% scaling"
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or perf.jsonl (optional) / Скриншоты или логи
+      description: "Drag & drop screenshots or paste the last 3-5 lines of `%LocalAppData%\\ScreenAssistant\\perf.jsonl` (never paste your API key)."
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,22 @@
+name: Build and Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Dag.exe (.NET Framework 4.8 csc.exe)
+        shell: cmd
+        run: Build.cmd
+
+      - name: Run offline unit tests
+        shell: cmd
+        run: Dag.exe --test
